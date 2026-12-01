@@ -3,6 +3,7 @@ Encoding=UTF-8
 Version=1.0
 Type=Application
 NoDisplay=true
+TryExec=java
 Exec=java -jar %f
 Name=Java
 Comment=java
