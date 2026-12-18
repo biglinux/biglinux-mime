@@ -6,9 +6,8 @@ pkgrel=$(date +%H%M)
 arch=('any')
 license=('GPL')
 url="https://github.com/biglinux/biglinux-mime"
-pkgdesc="Scriipt to solve some problems with sudo in KDE"
+pkgdesc="Default applications for each file type in BigLinux"
 source=("git+https://github.com/biglinux/biglinux-mime.git")
-depends=('yad' 'namcap' 'pamac-gtk')
 md5sums=(SKIP)
 
 package() {
